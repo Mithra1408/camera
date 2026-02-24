@@ -1,0 +1,29 @@
+body{
+    background-image: url(c1.jpg);
+    background-size:100%;
+}
+.main h5,a{
+    color: white;
+}
+.main{
+    display: flex;
+}
+.main a{
+    margin-left: 100px;
+    text-decoration: none;
+}
+.main a:hover{
+    text-decoration: underline;
+    color: bisque;
+}
+.main2 .p1{
+    font-size: 80px;
+    color: white;
+}
+.main2 .p2{
+    font-size: larger;
+    color: aliceblue;
+}
+.main2{
+    margin-left: 50px;
+}
